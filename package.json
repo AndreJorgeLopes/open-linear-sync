@@ -5,7 +5,7 @@
   "type": "module",
   "main": "./src/index.js",
   "bin": {
-    "open-linear-sync": "./src/cli.js"
+    "open-linear-sync": "src/cli.js"
   },
   "scripts": {
     "test": "node --test",
