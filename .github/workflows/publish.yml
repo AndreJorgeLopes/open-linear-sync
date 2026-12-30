@@ -30,4 +30,4 @@ jobs:
         run: npm run verify
 
       - name: Publish to npm
-        run: npm publish --provenance
+        run: npm publish --provenance --loglevel=verbose
